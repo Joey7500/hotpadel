@@ -1263,7 +1263,7 @@ const endLabels = {
     ctx.save();
     ctx.font = '600 11.5px Inter, sans-serif';
     ctx.textBaseline = 'middle';
-    items.forEach((it) => { ctx.fillStyle = '#cfdcec'; ctx.fillText(it.text, it.x + 7, it.y); });
+    items.forEach((it) => { ctx.fillStyle = '#d4d4d4'; ctx.fillText(it.text, it.x + 7, it.y); });
     ctx.restore();
   },
 };
@@ -1274,24 +1274,24 @@ const baseline1000 = {
     const { left, right } = chart.chartArea;
     const { ctx } = chart;
     ctx.save();
-    ctx.strokeStyle = 'rgba(169,187,210,.35)'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1;
+    ctx.strokeStyle = 'rgba(163,163,163,.35)'; ctx.setLineDash([4, 4]); ctx.lineWidth = 1;
     ctx.beginPath(); ctx.moveTo(left, y); ctx.lineTo(right, y); ctx.stroke();
-    ctx.fillStyle = 'rgba(169,187,210,.7)'; ctx.font = '500 10px Inter, sans-serif';
+    ctx.fillStyle = 'rgba(163,163,163,.7)'; ctx.font = '500 10px Inter, sans-serif';
     ctx.fillText('start 1000', left + 4, y - 6);
     ctx.restore();
   },
 };
 
 function chartBase() {
-  Chart.defaults.color = '#a9bbd2';
+  Chart.defaults.color = '#a3a3a3';
   Chart.defaults.font.family = 'Inter, sans-serif';
   Chart.defaults.font.size = 11;
   return {
     xTicks: { maxTicksLimit: window.innerWidth < 380 ? 3 : 5, maxRotation: 0, autoSkip: true, autoSkipPadding: 14 },
-    grid: { color: 'rgba(125,180,255,.08)', drawTicks: false },
+    grid: { color: 'rgba(255,255,255,.06)', drawTicks: false },
     tooltip: {
-      backgroundColor: '#10243f', borderColor: 'rgba(125,180,255,.28)', borderWidth: 1, padding: 10,
-      titleColor: '#eef4fb', bodyColor: '#cfdcec', usePointStyle: true, boxPadding: 4,
+      backgroundColor: '#1c1c1c', borderColor: 'rgba(255,255,255,.14)', borderWidth: 1, padding: 10,
+      titleColor: '#fafafa', bodyColor: '#d4d4d4', usePointStyle: true, boxPadding: 4,
     },
   };
 }
@@ -1327,7 +1327,7 @@ function renderCharts(all, nightRows) {
       const meta = chart.getDatasetMeta(0); const pt = meta.data[i];
       if (!pt) return;
       const { top, bottom } = chart.chartArea; const { ctx } = chart;
-      ctx.save(); ctx.strokeStyle = 'rgba(207,220,236,.35)'; ctx.lineWidth = 1;
+      ctx.save(); ctx.strokeStyle = 'rgba(212,212,212,.35)'; ctx.lineWidth = 1;
       ctx.beginPath(); ctx.moveTo(pt.x, top); ctx.lineTo(pt.x, bottom); ctx.stroke(); ctx.restore();
     },
   };
@@ -1337,7 +1337,7 @@ function renderCharts(all, nightRows) {
       labels,
       datasets: PLAYERS.map((p) => ({
         label: p, data: cum[p], borderColor: COLORS[p], backgroundColor: COLORS[p], borderWidth: 2, borderDash: dash,
-        pointRadius: 0, pointHoverRadius: 5, pointHoverBorderColor: '#0b1a30', pointHoverBorderWidth: 2, tension: 0.25,
+        pointRadius: 0, pointHoverRadius: 5, pointHoverBorderColor: '#141414', pointHoverBorderWidth: 2, tension: 0.25,
       })),
     },
     options: {
@@ -1386,7 +1386,7 @@ function renderCharts(all, nightRows) {
       datasets: PLAYERS.map((p) => ({
         label: p, data: nightRows.map(({ st }) => st.find((r) => r.name === p).points),
         borderColor: COLORS[p], backgroundColor: COLORS[p], borderWidth: 2, pointRadius: 4, pointHoverRadius: 6,
-        pointBorderColor: '#0b1a30', pointBorderWidth: 2, tension: 0.2,
+        pointBorderColor: '#141414', pointBorderWidth: 2, tension: 0.2,
       })),
     },
     options: {
@@ -1414,7 +1414,7 @@ function renderProfileChart(p, all, elo) {
       labels: matchLabels(all),
       datasets: [{
         label: 'ELO', endLabel: String(data[data.length - 1]), data, borderColor: COLORS[p], borderWidth: 2,
-        pointRadius: 0, pointHoverRadius: 5, pointHoverBackgroundColor: COLORS[p], pointHoverBorderColor: '#0b1a30', pointHoverBorderWidth: 2,
+        pointRadius: 0, pointHoverRadius: 5, pointHoverBackgroundColor: COLORS[p], pointHoverBorderColor: '#141414', pointHoverBorderWidth: 2,
         tension: 0.25, fill: true,
         backgroundColor: (ctx) => {
           const { chartArea, ctx: c } = ctx.chart;
@@ -1469,11 +1469,11 @@ function drawShareImage(sid) {
   const W = 1080; const H = 1350;
   const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
   const ctx = cv.getContext('2d');
-  const BC = '"Barlow Condensed", Inter, sans-serif';
-  const LIME = '#d4f53c';
+  const BC = 'Inter, sans-serif';
+  const LIME = '#ea580c';
 
   const bg = ctx.createLinearGradient(0, 0, 0, H);
-  bg.addColorStop(0, '#14468a'); bg.addColorStop(0.42, '#0b1f3c'); bg.addColorStop(1, '#06111f');
+  bg.addColorStop(0, '#1c1c1c'); bg.addColorStop(1, '#0a0a0a');
   ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
   ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.lineWidth = 3;
   rr(ctx, 36, 36, W - 72, H - 72, 30); ctx.stroke();
@@ -1481,38 +1481,38 @@ function drawShareImage(sid) {
 
   // hlavička
   ctx.fillStyle = LIME; ctx.beginPath(); ctx.arc(108, 112, 38, 0, Math.PI * 2); ctx.fill();
-  ctx.strokeStyle = '#0b1a30'; ctx.lineWidth = 5;
+  ctx.strokeStyle = '#141414'; ctx.lineWidth = 5;
   ctx.beginPath(); ctx.arc(72, 112, 30, -0.9, 0.9); ctx.stroke();
   ctx.beginPath(); ctx.arc(144, 112, 30, Math.PI - 0.9, Math.PI + 0.9); ctx.stroke();
   ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
   ctx.font = `italic 900 72px ${BC}`; ctx.fillStyle = '#fff'; ctx.fillText('HOT', 164, 138);
   const hw = ctx.measureText('HOT').width; ctx.fillStyle = LIME; ctx.fillText('PADEL', 164 + hw, 138);
-  ctx.textAlign = 'right'; ctx.fillStyle = '#eef4fb'; ctx.font = `800 40px ${BC}`;
+  ctx.textAlign = 'right'; ctx.fillStyle = '#fafafa'; ctx.font = `800 40px ${BC}`;
   const dl = fmtLong(s.played_on); ctx.fillText(dl.charAt(0).toUpperCase() + dl.slice(1), W - 72, 106);
-  ctx.fillStyle = '#a9bbd2'; ctx.font = '500 26px Inter, sans-serif';
+  ctx.fillStyle = '#a3a3a3'; ctx.font = '500 26px Inter, sans-serif';
   ctx.fillText(`${nZap(ms.length)} · ${ms.length * TOTAL} míčků`, W - 72, 146);
 
   // vítěz
   const win = st[0];
   ctx.textAlign = 'center'; ctx.fillStyle = LIME; ctx.font = '800 30px Inter, sans-serif';
   ctx.fillText('🏆  VÍTĚZ VEČERA', W / 2, 250);
-  ctx.save(); ctx.shadowColor = 'rgba(212,245,60,.55)'; ctx.shadowBlur = 50;
-  ctx.beginPath(); ctx.arc(W / 2, 420, 132, 0, Math.PI * 2); ctx.fillStyle = 'rgba(212,245,60,.25)'; ctx.fill(); ctx.restore();
+  ctx.save(); ctx.shadowColor = 'rgba(234,88,12,.55)'; ctx.shadowBlur = 50;
+  ctx.beginPath(); ctx.arc(W / 2, 420, 132, 0, Math.PI * 2); ctx.fillStyle = 'rgba(234,88,12,.25)'; ctx.fill(); ctx.restore();
   drawAvatar(ctx, win.name, W / 2, 420, 124, 10, LIME);
   ctx.save(); ctx.translate(W / 2 + 108, 312); ctx.rotate(0.35); ctx.font = '84px sans-serif'; ctx.fillText('👑', 0, 0); ctx.restore();
   ctx.fillStyle = '#fff'; ctx.font = `italic 900 104px ${BC}`; ctx.fillText(win.name.toUpperCase(), W / 2, 640);
-  ctx.fillStyle = '#cfdcec'; ctx.font = '600 32px Inter, sans-serif';
+  ctx.fillStyle = '#d4d4d4'; ctx.font = '600 32px Inter, sans-serif';
   ctx.fillText(`${win.points} bodů · ${win.wins} výher · ELO ${Math.round(elo.total[win.name])} (${signed(deltas[win.name] || 0)})`, W / 2, 690);
 
   // tabulka
   const colV = 700; const colB = 850; const colE = 1005;
-  ctx.font = '700 22px Inter, sans-serif'; ctx.fillStyle = '#6f86a3'; ctx.textAlign = 'right';
+  ctx.font = '700 22px Inter, sans-serif'; ctx.fillStyle = '#808080'; ctx.textAlign = 'right';
   ctx.fillText('BODY', colV, 752); ctx.fillText('VÝHRY', colB, 752); ctx.fillText('ELO', colE, 752);
-  const rankBg = [LIME, 'rgba(143,196,255,.25)', 'rgba(245,177,61,.25)', 'rgba(255,255,255,.08)'];
-  const rankFg = ['#0b1a30', '#bfe0ff', '#f5b13d', '#a9bbd2'];
+  const rankBg = [LIME, 'rgba(255,255,255,.25)', 'rgba(245,177,61,.25)', 'rgba(255,255,255,.08)'];
+  const rankFg = ['#fff', '#fafafa', '#f5b13d', '#a3a3a3'];
   st.forEach((r, i) => {
     const y = 772 + i * 104;
-    rr(ctx, 64, y, W - 128, 90, 22); ctx.fillStyle = i === 0 ? 'rgba(212,245,60,.10)' : 'rgba(255,255,255,.05)'; ctx.fill();
+    rr(ctx, 64, y, W - 128, 90, 22); ctx.fillStyle = i === 0 ? 'rgba(234,88,12,.10)' : 'rgba(255,255,255,.05)'; ctx.fill();
     ctx.beginPath(); ctx.arc(116, y + 45, 24, 0, Math.PI * 2); ctx.fillStyle = rankBg[i]; ctx.fill();
     ctx.fillStyle = rankFg[i]; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.font = '800 26px Inter, sans-serif'; ctx.fillText(String(i + 1), 116, y + 46);
     drawAvatar(ctx, r.name, 196, y + 45, 32, 4);
@@ -1530,10 +1530,10 @@ function drawShareImage(sid) {
     const big = [...ms].sort((x, y) => Math.abs(y.score_a - y.score_b) - Math.abs(x.score_a - x.score_b))[0];
     const bw = big.score_a > big.score_b ? big.team_a : big.team_b;
     const close = ms.filter((m) => Math.abs(m.score_a - m.score_b) === 1).length;
-    ctx.textAlign = 'center'; ctx.fillStyle = '#a9bbd2'; ctx.font = '500 27px Inter, sans-serif';
+    ctx.textAlign = 'center'; ctx.fillStyle = '#a3a3a3'; ctx.font = '500 27px Inter, sans-serif';
     ctx.fillText(`Největší výhra ${Math.max(big.score_a, big.score_b)}:${Math.min(big.score_a, big.score_b)} (${bw[0]} & ${bw[1]}) · těsných 11:10: ${close}×`, W / 2, 1222);
   }
-  ctx.fillStyle = '#6f86a3'; ctx.font = '600 24px Inter, sans-serif'; ctx.textAlign = 'center';
+  ctx.fillStyle = '#808080'; ctx.font = '600 24px Inter, sans-serif'; ctx.textAlign = 'center';
   ctx.fillText(SITE_URL.replace('https://', '').replace(/\/$/, ''), W / 2, 1282);
   return cv;
 }
