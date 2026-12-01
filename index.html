@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>HotPadel</title>
   <meta name="description" content="Naše týdenní padel Americano – výsledky, historie a statistiky.">
-  <meta name="theme-color" content="#06111f">
+  <meta name="theme-color" content="#0a0a0a">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -22,19 +22,17 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
-  <div class="bg-court" aria-hidden="true"></div>
-
   <header class="topbar">
     <div class="brand">
       <div class="logo" aria-hidden="true">
         <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="13"/><path d="M8 7.5c4 4 4 13 0 17M24 7.5c-4 4-4 13 0 17"/></svg>
       </div>
       <div>
-        <div class="brand-name">HOT<span>PADEL</span></div>
+        <div class="brand-name">Hot<span>Padel</span></div>
         <div class="brand-sub">Americano · 21 míčků · 4 hráči</div>
       </div>
     </div>
@@ -44,7 +42,7 @@
   <main class="app">
     <!-- ================= HRÁT ================= -->
     <section id="view-play" class="view" data-view="hrat">
-      <div class="session-head card glass">
+      <div class="session-head card">
         <div>
           <div id="sessionDate" class="session-date">Dnes</div>
           <div id="sessionSub" class="session-sub">Nový večer začne prvním zapsaným zápasem</div>
@@ -60,7 +58,6 @@
       </div>
 
       <div class="card match-card">
-        <div class="court-lines" aria-hidden="true"></div>
         <div class="match-head">
           <span class="pill-ball">Zápas #<span id="matchNo">1</span></span>
           <span id="rotationLabel" class="muted small">Kombinace 1/3</span>
@@ -237,6 +234,6 @@
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js" defer></script>
-  <script src="app.js?v=17" defer></script>
+  <script src="app.js?v=18" defer></script>
 </body>
 </html>
