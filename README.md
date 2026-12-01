@@ -5,7 +5,7 @@ Our weekly padel Americano (4 players, 21 balls per match): live scoring, histor
 **Web:** https://joey7500.github.io/hotpadel/
 
 ## How it works
-- **Hrát:** enter scores during the game. The first saved match automatically creates a new evening with today's date. All phones see the results live.
+- **Hrát:** before the first match, pick which pairing starts (e.g. to continue where a shorter evening stopped); the other two combinations then rotate from there. Enter scores during the game. The first saved match automatically creates a new evening with today's date. All phones see the results live.
 - **Ukončit večer:** closes the evening and moves it to history. If you forget, it closes itself after 10 hours of inactivity.
 - **Historie:** every evening by date. Tap one for the detail view. Tap any match to fix or delete it.
 - **Statistiky:** overall table, form, records, best pairs, head-to-head and charts.
