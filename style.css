@@ -209,6 +209,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 }
 .quick button:active { transform: scale(.94); }
 .quick button.sel { background: var(--ball); color: #0b1a30; border-color: var(--ball); }
+.start-pick { grid-template-columns: repeat(3, 1fr); margin-bottom: 12px; }
+.start-pick button { height: auto; padding: 6px 2px; font-size: 14px; line-height: 1.15; }
+.start-pick small { display: block; font-size: 11px; font-weight: 600; opacity: .75; }
 .validation { position: relative; text-align: center; font-size: 12.5px; font-weight: 600; min-height: 18px; margin: 10px 0 6px; color: var(--amber); }
 .validation.ok { color: var(--ball); }
 .btn-confirm {

@@ -165,7 +165,14 @@ function isStale(s, matches = state.matches) { return Date.now() - lastActivity(
 function openSession() { return state.sessions.filter((s) => !s.finished && !isStale(s)).sort(byCreated).pop() || null; }
 function sortedSessions() { return [...state.sessions].sort((a, b) => b.played_on.localeCompare(a.played_on) || byCreated(b, a)); }
 function nextMatchNo(ms) { return ms.length ? Math.max(...ms.map((m) => m.match_no)) + 1 : 1; }
-function rotationFor(no) { return ROTATIONS[(no - 1) % ROTATIONS.length]; }
+let startRot = 0; // kombinace zvolená pro první zápas nového večera
+/** index kombinace pro zápas č. no; start večera se odvodí z jeho prvního zápasu (sdílí se mezi telefony) */
+function rotIndex(no, ms) {
+  const f = ms[0];
+  const i = f ? ROTATIONS.findIndex((r) => [r.teamA, r.teamB].some((t) => teamKey(t) === teamKey(f.team_a))) : -1;
+  const base = i >= 0 ? i - (f.match_no - 1) : startRot;
+  return (((base + no - 1) % ROTATIONS.length) + ROTATIONS.length) % ROTATIONS.length;
+}
 /** všechny zápasy chronologicky (večer → číslo zápasu) */
 function chronoMatches() {
   const order = new Map([...state.sessions].sort((a, b) => a.played_on.localeCompare(b.played_on) || byCreated(a, b)).map((s, i) => [String(s.id), i]));
@@ -646,7 +653,8 @@ function currentPlay() {
   const sess = openSession();
   const ms = sess ? matchesOf(sess.id) : [];
   const no = nextMatchNo(ms);
-  return { sess, ms, no, rot: rotationFor(no), rotIdx: (no - 1) % ROTATIONS.length };
+  const rotIdx = rotIndex(no, ms);
+  return { sess, ms, no, rot: ROTATIONS[rotIdx], rotIdx };
 }
 
 function renderPlay() {
@@ -664,6 +672,9 @@ function renderPlay() {
   el.tonightTable.innerHTML = standingsTable(standings(ms), { fx: 'evening' });
   el.matchNo.textContent = no;
   el.rotationLabel.textContent = `Kombinace ${rotIdx + 1}/3`;
+  $('startPick').classList.toggle('hidden', ms.length > 0);
+  $('startPick').innerHTML = ROTATIONS.map((r, i) => `<button type="button" data-i="${i}" class="${i === rotIdx ? 'sel' : ''}" aria-pressed="${i === rotIdx}">
+    ${r.teamA.join(' & ')}<small>vs ${r.teamB.join(' & ')}</small></button>`).join('');
   const names = (t) => `<div class="team-avs">${av(t[0], 46)}${av(t[1], 46)}</div>${t[0]}<span class="amp">&</span>${t[1]}`;
   el.teamANames.innerHTML = names(rot.teamA);
   el.teamBNames.innerHTML = names(rot.teamB);
@@ -744,7 +755,7 @@ function confirmMatch() {
     sess = { id: ref };
   }
   const no = nextMatchNo(matchesOf(sess.id));
-  const rot = rotationFor(no);
+  const rot = ROTATIONS[rotIndex(no, matchesOf(sess.id))];
   outbox.push({
     kind: 'match', uid: `q-${uid()}`, session_id: sess.id, match_no: no, team_a: [...rot.teamA], team_b: [...rot.teamB],
     score_a: a, score_b: b, created_at: new Date().toISOString(),
@@ -1654,6 +1665,7 @@ el.scoreB.addEventListener('input', () => handleScoreInput('B'));
   i.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !el.confirmBtn.disabled) { e.preventDefault(); i.blur(); confirmMatch(); } });
 });
 el.confirmBtn.addEventListener('click', confirmMatch);
+$('startPick').addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) { startRot = +b.dataset.i; renderPlay(); } });
 el.undoBtn.addEventListener('click', undoLast);
 el.finishBtn.addEventListener('click', finishSession);
 el.outboxBanner.addEventListener('click', (e) => {
