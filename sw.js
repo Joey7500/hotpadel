@@ -1,8 +1,8 @@
 /* HotPadel service worker – aplikace se otevře i bez signálu. Data řeší app.js (cache + fronta). */
-const CACHE = 'hotpadel-v18';
+const CACHE = 'hotpadel-v19';
 const SHELL = [
-  './', 'index.html', 'style.css?v=18', 'app.js?v=18', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/apple-touch-icon.png',
+  './', 'index.html', 'style.css?v=19', 'app.js?v=19', 'manifest.webmanifest',
+  'icons/icon-192.png?v=2', 'icons/apple-touch-icon.png?v=2',
   'avatars/honza.jpg?v=1', 'avatars/martin.jpg?v=1', 'avatars/pepa.jpg?v=1', 'avatars/matous.jpg?v=1',
   'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js',
   'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js',
