@@ -1,0 +1,946 @@
+{
+  "sessions": [
+    {
+      "id": 1,
+      "played_on": "2026-11-23",
+      "finished": true,
+      "note": null,
+      "created_at": "2026-11-23T19:00:00+00:00"
+    },
+    {
+      "id": 55,
+      "played_on": "2026-11-17",
+      "finished": true,
+      "note": null,
+      "created_at": "2026-11-17T18:00:00+00:00"
+    },
+    {
+      "id": 72,
+      "played_on": "2026-11-30",
+      "finished": true,
+      "note": null,
+      "created_at": "2026-11-30T19:13:10.156038+00:00"
+    },
+    {
+      "id": 73,
+      "played_on": "2026-12-02",
+      "finished": false,
+      "note": null,
+      "created_at": "2026-12-02T19:12:39.188365+00:00"
+    }
+  ],
+  "matches": [
+    {
+      "id": 1,
+      "session_id": 1,
+      "match_no": 1,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-23T19:05:00+00:00"
+    },
+    {
+      "id": 2,
+      "session_id": 1,
+      "match_no": 2,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 7,
+      "score_b": 14,
+      "created_at": "2026-11-23T19:12:00+00:00"
+    },
+    {
+      "id": 3,
+      "session_id": 1,
+      "match_no": 3,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-23T19:19:00+00:00"
+    },
+    {
+      "id": 4,
+      "session_id": 1,
+      "match_no": 4,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-23T19:26:00+00:00"
+    },
+    {
+      "id": 5,
+      "session_id": 1,
+      "match_no": 5,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 3,
+      "score_b": 18,
+      "created_at": "2026-11-23T19:33:00+00:00"
+    },
+    {
+      "id": 6,
+      "session_id": 1,
+      "match_no": 6,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-23T19:40:00+00:00"
+    },
+    {
+      "id": 7,
+      "session_id": 1,
+      "match_no": 7,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-23T19:47:00+00:00"
+    },
+    {
+      "id": 8,
+      "session_id": 1,
+      "match_no": 8,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-23T19:54:00+00:00"
+    },
+    {
+      "id": 9,
+      "session_id": 1,
+      "match_no": 9,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 13,
+      "score_b": 8,
+      "created_at": "2026-11-23T20:01:00+00:00"
+    },
+    {
+      "id": 10,
+      "session_id": 1,
+      "match_no": 10,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 7,
+      "score_b": 14,
+      "created_at": "2026-11-23T20:08:00+00:00"
+    },
+    {
+      "id": 11,
+      "session_id": 1,
+      "match_no": 11,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-23T20:15:00+00:00"
+    },
+    {
+      "id": 12,
+      "session_id": 1,
+      "match_no": 12,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-23T20:22:00+00:00"
+    },
+    {
+      "id": 13,
+      "session_id": 1,
+      "match_no": 13,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-23T20:29:00+00:00"
+    },
+    {
+      "id": 14,
+      "session_id": 1,
+      "match_no": 14,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 14,
+      "score_b": 7,
+      "created_at": "2026-11-23T20:36:00+00:00"
+    },
+    {
+      "id": 19,
+      "session_id": 1,
+      "match_no": 15,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-24T00:29:37.630959+00:00"
+    },
+    {
+      "id": 158,
+      "session_id": 55,
+      "match_no": 1,
+      "team_a": [
+        "Matouš",
+        "Martin"
+      ],
+      "team_b": [
+        "Honza",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-17T18:00:00+00:00"
+    },
+    {
+      "id": 159,
+      "session_id": 55,
+      "match_no": 2,
+      "team_a": [
+        "Matouš",
+        "Honza"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 13,
+      "score_b": 8,
+      "created_at": "2026-11-17T18:04:00+00:00"
+    },
+    {
+      "id": 160,
+      "session_id": 55,
+      "match_no": 3,
+      "team_a": [
+        "Matouš",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Honza"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-17T18:08:00+00:00"
+    },
+    {
+      "id": 161,
+      "session_id": 55,
+      "match_no": 4,
+      "team_a": [
+        "Matouš",
+        "Martin"
+      ],
+      "team_b": [
+        "Honza",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-17T18:12:00+00:00"
+    },
+    {
+      "id": 162,
+      "session_id": 55,
+      "match_no": 5,
+      "team_a": [
+        "Matouš",
+        "Honza"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-17T18:16:00+00:00"
+    },
+    {
+      "id": 163,
+      "session_id": 55,
+      "match_no": 6,
+      "team_a": [
+        "Matouš",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Honza"
+      ],
+      "score_a": 14,
+      "score_b": 7,
+      "created_at": "2026-11-17T18:20:00+00:00"
+    },
+    {
+      "id": 164,
+      "session_id": 55,
+      "match_no": 7,
+      "team_a": [
+        "Matouš",
+        "Martin"
+      ],
+      "team_b": [
+        "Honza",
+        "Pepa"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-17T18:24:00+00:00"
+    },
+    {
+      "id": 165,
+      "session_id": 55,
+      "match_no": 8,
+      "team_a": [
+        "Matouš",
+        "Honza"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-17T18:28:00+00:00"
+    },
+    {
+      "id": 166,
+      "session_id": 55,
+      "match_no": 9,
+      "team_a": [
+        "Matouš",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Honza"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-11-17T18:32:00+00:00"
+    },
+    {
+      "id": 167,
+      "session_id": 55,
+      "match_no": 10,
+      "team_a": [
+        "Matouš",
+        "Martin"
+      ],
+      "team_b": [
+        "Honza",
+        "Pepa"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-17T18:36:00+00:00"
+    },
+    {
+      "id": 168,
+      "session_id": 55,
+      "match_no": 11,
+      "team_a": [
+        "Matouš",
+        "Honza"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 13,
+      "score_b": 8,
+      "created_at": "2026-11-17T18:40:00+00:00"
+    },
+    {
+      "id": 169,
+      "session_id": 55,
+      "match_no": 12,
+      "team_a": [
+        "Matouš",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Honza"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-17T18:44:00+00:00"
+    },
+    {
+      "id": 170,
+      "session_id": 55,
+      "match_no": 13,
+      "team_a": [
+        "Matouš",
+        "Martin"
+      ],
+      "team_b": [
+        "Honza",
+        "Pepa"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-11-17T18:48:00+00:00"
+    },
+    {
+      "id": 171,
+      "session_id": 55,
+      "match_no": 14,
+      "team_a": [
+        "Matouš",
+        "Honza"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-11-17T18:52:00+00:00"
+    },
+    {
+      "id": 172,
+      "session_id": 55,
+      "match_no": 15,
+      "team_a": [
+        "Matouš",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Honza"
+      ],
+      "score_a": 14,
+      "score_b": 7,
+      "created_at": "2026-11-17T18:56:00+00:00"
+    },
+    {
+      "id": 223,
+      "session_id": 72,
+      "match_no": 1,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 7,
+      "score_b": 14,
+      "created_at": "2026-11-30T19:13:10.299877+00:00"
+    },
+    {
+      "id": 224,
+      "session_id": 72,
+      "match_no": 2,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-30T19:21:23.233927+00:00"
+    },
+    {
+      "id": 225,
+      "session_id": 72,
+      "match_no": 3,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-30T19:30:12.211841+00:00"
+    },
+    {
+      "id": 226,
+      "session_id": 72,
+      "match_no": 4,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-30T19:39:30.8619+00:00"
+    },
+    {
+      "id": 227,
+      "session_id": 72,
+      "match_no": 5,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 7,
+      "score_b": 14,
+      "created_at": "2026-11-30T19:48:19.5935+00:00"
+    },
+    {
+      "id": 228,
+      "session_id": 72,
+      "match_no": 6,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 14,
+      "score_b": 7,
+      "created_at": "2026-11-30T19:57:43.479123+00:00"
+    },
+    {
+      "id": 229,
+      "session_id": 72,
+      "match_no": 7,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-11-30T20:07:16.939555+00:00"
+    },
+    {
+      "id": 230,
+      "session_id": 72,
+      "match_no": 8,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 8,
+      "score_b": 13,
+      "created_at": "2026-11-30T20:15:38.871078+00:00"
+    },
+    {
+      "id": 231,
+      "session_id": 72,
+      "match_no": 9,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 14,
+      "score_b": 7,
+      "created_at": "2026-11-30T20:24:36.860807+00:00"
+    },
+    {
+      "id": 232,
+      "session_id": 72,
+      "match_no": 10,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-11-30T20:33:32.734047+00:00"
+    },
+    {
+      "id": 233,
+      "session_id": 72,
+      "match_no": 11,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 8,
+      "score_b": 13,
+      "created_at": "2026-11-30T20:41:53.10686+00:00"
+    },
+    {
+      "id": 234,
+      "session_id": 72,
+      "match_no": 12,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 8,
+      "score_b": 13,
+      "created_at": "2026-11-30T20:49:20.4854+00:00"
+    },
+    {
+      "id": 235,
+      "session_id": 72,
+      "match_no": 13,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-11-30T21:01:18.710014+00:00"
+    },
+    {
+      "id": 236,
+      "session_id": 73,
+      "match_no": 1,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 7,
+      "score_b": 14,
+      "created_at": "2026-12-02T19:12:39.29042+00:00"
+    },
+    {
+      "id": 237,
+      "session_id": 73,
+      "match_no": 2,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 15,
+      "score_b": 6,
+      "created_at": "2026-12-02T19:21:08.30568+00:00"
+    },
+    {
+      "id": 238,
+      "session_id": 73,
+      "match_no": 3,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-12-02T19:29:27.07956+00:00"
+    },
+    {
+      "id": 239,
+      "session_id": 73,
+      "match_no": 4,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-12-02T19:38:52.226159+00:00"
+    },
+    {
+      "id": 240,
+      "session_id": 73,
+      "match_no": 5,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-12-02T19:46:43.976084+00:00"
+    },
+    {
+      "id": 241,
+      "session_id": 73,
+      "match_no": 6,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 13,
+      "score_b": 8,
+      "created_at": "2026-12-02T19:55:20.561232+00:00"
+    },
+    {
+      "id": 242,
+      "session_id": 73,
+      "match_no": 7,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 8,
+      "score_b": 13,
+      "created_at": "2026-12-02T20:02:55.265265+00:00"
+    },
+    {
+      "id": 243,
+      "session_id": 73,
+      "match_no": 8,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-12-02T20:10:33.392096+00:00"
+    },
+    {
+      "id": 244,
+      "session_id": 73,
+      "match_no": 9,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-12-02T20:18:40.609616+00:00"
+    },
+    {
+      "id": 245,
+      "session_id": 73,
+      "match_no": 10,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 13,
+      "score_b": 8,
+      "created_at": "2026-12-02T20:27:10.474541+00:00"
+    },
+    {
+      "id": 246,
+      "session_id": 73,
+      "match_no": 11,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 10,
+      "score_b": 11,
+      "created_at": "2026-12-02T20:34:52.95697+00:00"
+    },
+    {
+      "id": 247,
+      "session_id": 73,
+      "match_no": 12,
+      "team_a": [
+        "Honza",
+        "Martin"
+      ],
+      "team_b": [
+        "Pepa",
+        "Matouš"
+      ],
+      "score_a": 12,
+      "score_b": 9,
+      "created_at": "2026-12-02T20:44:10.666195+00:00"
+    },
+    {
+      "id": 248,
+      "session_id": 73,
+      "match_no": 13,
+      "team_a": [
+        "Honza",
+        "Pepa"
+      ],
+      "team_b": [
+        "Martin",
+        "Matouš"
+      ],
+      "score_a": 9,
+      "score_b": 12,
+      "created_at": "2026-12-02T20:51:14.201212+00:00"
+    },
+    {
+      "id": 249,
+      "session_id": 73,
+      "match_no": 14,
+      "team_a": [
+        "Honza",
+        "Matouš"
+      ],
+      "team_b": [
+        "Martin",
+        "Pepa"
+      ],
+      "score_a": 11,
+      "score_b": 10,
+      "created_at": "2026-12-02T20:59:21.457011+00:00"
+    }
+  ]
+}
